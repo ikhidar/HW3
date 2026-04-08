@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Episodes</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+
+    <h1>Episodes</h1>
+
+    <%- include('parts/nav') %>
+
+    <img class="page-img" src="/img/episodes.jpg" alt="Episodes">
+
+    <h2>Search for an Episode</h2>
+
+    <form action="/getEpisode" method="get">
+        <div class="card">
+            <p>Enter an episode number from 1 to 51</p>
+
+            <input 
+                type="number" 
+                name="episodes" 
+                id="episodes" 
+                placeholder="Enter episode number" 
+                min="1" 
+                max="51" 
+                required
+            >
+
+            <button id="submit">Submit</button>
+        </div>
+    </form>
+
+    <%- include('partials/footer') %>
+
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Locations</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+
+    <h1>Locations</h1>
+
+    <%- include('parts/nav') %>
+
+    <img class="page-img" src="/img/locations.jpg" alt="Locations">
+
+    <h2>Choose Location Option</h2>
+
+    <form action="/getLocation">
+
+        <div class="card">
+
+            <label>
+                <input type="radio" name="location" value="1">
+                Get 5 random locations
+            </label>
+            <br><br>
+
+            <label>
+                <input type="radio" name="location" value="2">
+                Get the first 5 locations
+            </label>
+            <br><br>
+
+            <label>
+                <input type="radio" name="location" value="3">
+                Get 5 consecutive locations
+            </label>
+            <br><br>
+
+            <button>Submit</button>
+
+        </div>
+
+    </form>
+
+    <section>
+        <p><strong>Option 1:</strong> Get 5 random locations</p>
+        <p><strong>Option 2:</strong> Get the first 5 main locations</p>
+        <p><strong>Option 3:</strong> Get 5 locations in order</p>
+    </section>
+
+    <%- include('partials/footer') %>
+
+</body>
+</html>

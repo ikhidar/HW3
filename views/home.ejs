@@ -1,0 +1,41 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rick and Morty Explorer</title>
+
+    <%- include('partials/boot') %>
+</head>
+
+<body>
+
+    <h1>Rick and Morty Explorer</h1>
+
+    <%- include('parts/nav') %>
+
+    <img id="banner" src="/img/home.png" alt="Rick and Morty Portal">
+
+    <section>
+        <p>
+            Welcome! This website allows you to explore information about the show
+            <strong>Rick and Morty</strong>.
+        </p>
+
+        <p>
+            Visit the <strong>Characters</strong> page to see five random characters from the show.
+        </p>
+
+        <p>
+            On the <strong>Episodes</strong> page, you can search and view details about any of the 51 episodes.
+        </p>
+
+        <p>
+            The <strong>Locations</strong> page lets you explore different places from the Rick and Morty universe.
+        </p>
+    </section>
+
+    <%- include('partials/footer') %>
+
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <%- include('partials/boot.ejs') %>
+
+</head>
+<body>
+  <%- include('partials/menu.ejs') %>
+  <h1>PICK A CHARACTER</h1>
+
+  <form action="/character">
+    <div> 
+     <input type="number" name="characterSearch" placeholder="1-826">
+     <button class="btn btn-outline-info">ENTER!</button>
+ </div>
+ </form>
+
+  <div>
+    <p><span >Character Name: </span><span ><%= character.data.name %></span></p> <br>
+    <p><span >Character Status: </span><span><%= character.data.status %></span></p> <br>
+    <p><span >Character Species: </span><span ><%= character.data.species %></span></p> <br>
+
+    <img src="<%=character.data.image %>" alt="" class="cImg"> <br>
+<%- include('partials/footer') %>
+</div>
+</body>
+</html>
